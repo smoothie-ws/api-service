@@ -1,10 +1,10 @@
 # Telegram Data LLM Bot
 
-Telegram-бот для анализа датасетов через LLM:
+Telegram-бот для анализа датасетов с DeepSeek:
 
-- бот принимает файл датасета и опциональный контекст в тексте сообщения
+- бот принимает файл датасета и опциональный контекст в тексте сообщения (который можно установить до отправки файла)
 - модель вызывается через `chat/completions` с tool `run_python`
-- бот отправляет пользователю отчет
+- бот отправляет отчет
 
 ## Prompt Injection:
 
@@ -39,3 +39,13 @@ python script.py
 
 - `/start`
 - `/help`
+
+## Демонстрация
+
+### Анализ с текстовым контекстом
+
+<img width="620" height="762" alt="image" src="https://github.com/user-attachments/assets/02538169-e796-488c-9874-3a171e097eab" />
+
+### Защита от prompt injection
+
+<img width="621" height="598" alt="image" src="https://github.com/user-attachments/assets/805526b7-ce10-45c2-a3c4-40a8aee0292f" />
